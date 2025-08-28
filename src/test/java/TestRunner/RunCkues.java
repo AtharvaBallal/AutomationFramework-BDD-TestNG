@@ -16,7 +16,7 @@ import org.testng.annotations.DataProvider;
                 "timeline:src/test/resources/Reports/test-output-thread/",
                 "rerun:src/test/resources/RerunLog/Rerun.txt"
         },
-        tags = "@Login"
+        tags = "@registeruser"
 )
 public class RunCkues extends AbstractTestNGCucumberTests {
 
@@ -25,4 +25,5 @@ public class RunCkues extends AbstractTestNGCucumberTests {
         public Object [] [] scenarios(){
                 return super.scenarios();
         }
+
 }
